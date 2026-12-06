@@ -2515,4 +2515,40 @@ display: block;
     top: 18%;
     width: 105px;
   }
+}/* CONTACT DETAILS UNDER BENNY'S PROFILE */
+
+.benny-contact {
+  position: absolute;
+  top: 77%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+
+  width: 240px;
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-shadow: 0 0 8px rgba(215, 173, 99, 0.5);
+}
+
+.benny-contact span {
+  color: #d7ad63;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+}
+
+.benny-contact a {
+  color: #fff0ce;
+  text-decoration: none;
+}
+
+.benny-contact a:hover {
+  color: #ffe5ad;
+  text-shadow: 0 0 12px #d7ad63;
 }
