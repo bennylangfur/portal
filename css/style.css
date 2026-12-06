@@ -2483,4 +2483,36 @@ display: block;
     letter-spacing: -1px;
   }
 
+}/* =====================================
+   THE SOUND JOURNEY POSTER
+===================================== */
+
+.sound-journey-poster {
+  position: absolute;
+  left: 68%;
+  top: 50%;
+  width: clamp(150px, 17vw, 230px);
+  transform: translate(-50%, -50%);
+  z-index: 25;
+  pointer-events: none;
+}
+
+.sound-journey-poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 2px solid rgba(215, 173, 99, 0.8);
+  border-radius: 5px;
+  box-shadow:
+    0 0 15px rgba(215, 173, 99, 0.3),
+    0 12px 35px oklab(0% 0 0 / 0.7);
+}
+
+/* Smaller screens */
+@media (max-width: 650px) {
+  .sound-journey-poster {
+    left: 78%;
+    top: 18%;
+    width: 105px;
+  }
 }
